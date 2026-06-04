@@ -1,7 +1,6 @@
 # Hi there, I'm Jesan Khan! 👋
 
-### 🎓 Data Science Student | 🐍 Python Developer | 📊 Aspiring Data Analyst
-
+### 🎓 Data Science Student
 [![Portfolio](https://img.shields.io/badge/Portfolio-00d4aa?style=for-the-badge&logo=github&logoColor=black)](https://jesankhan2005.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jesankhan2005)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/jesankhan2005)
@@ -10,7 +9,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 2nd Year **B.Sc Data Science** student at **MAKAUT University**, Kolkata
+- 🎓 **B.Sc Data Science** student at **MAKAUT University**, Kolkata
 - 💡 Passionate about turning raw data into meaningful insights
 - 🚀 Always learning, always building
 - 📍 Kolkata, West Bengal, India
