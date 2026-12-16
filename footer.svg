@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
-<defs><linearGradient id="f"><stop stop-color="#24104f"/><stop offset="1" stop-color="#063b72"/></linearGradient></defs>
-<rect width="1000" height="150" rx="18" fill="url(#f)" stroke="#4c1d95"/>
-<text x="500" y="62" fill="#c4b5fd" font-family="Arial" font-size="14" text-anchor="middle" letter-spacing="4">LET'S CONNECT &amp; CREATE</text>
-<text x="500" y="103" fill="#ffffff" font-family="Arial" font-size="30" font-weight="bold" text-anchor="middle">Ideas into insight. Data into impact.</text>
-</svg>
