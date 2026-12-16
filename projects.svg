@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190">
+<rect width="900" height="190" rx="18" fill="#0b0a18" stroke="#38276a"/>
+<g font-family="Arial">
+<rect x="18" y="18" width="278" height="154" rx="12" fill="#17132c" stroke="#6d28d9"/>
+<text x="38" y="54" fill="#c4b5fd" font-size="13" letter-spacing="2">01 / RECOMMENDATION</text>
+<text x="38" y="88" fill="#fff" font-size="21" font-weight="bold">Movie Recommender</text>
+<text x="38" y="119" fill="#a5b4fc" font-size="14">Cosine similarity • 5K+ movies</text>
+<text x="38" y="149" fill="#38bdf8" font-size="13">PYTHON  /  ML  /  STREAMLIT</text>
+<rect x="311" y="18" width="278" height="154" rx="12" fill="#111b31" stroke="#1d4ed8"/>
+<text x="331" y="54" fill="#7dd3fc" font-size="13" letter-spacing="2">02 / DATA ANALYSIS</text>
+<text x="331" y="88" fill="#fff" font-size="21" font-weight="bold">Chicago Crime</text>
+<text x="331" y="119" fill="#a5b4fc" font-size="14">7.8M+ records analyzed</text>
+<text x="331" y="149" fill="#38bdf8" font-size="13">PYTHON  /  SQL</text>
+<rect x="604" y="18" width="278" height="154" rx="12" fill="#17132c" stroke="#6d28d9"/>
+<text x="624" y="54" fill="#c4b5fd" font-size="13" letter-spacing="2">03 / PREDICTIVE MODEL</text>
+<text x="624" y="88" fill="#fff" font-size="21" font-weight="bold">Titanic Prediction</text>
+<text x="624" y="119" fill="#a5b4fc" font-size="14">Random Forest • 78.2%*</text>
+<text x="624" y="149" fill="#38bdf8" font-size="13">PYTHON  /  ML</text>
+</g>
+</svg>

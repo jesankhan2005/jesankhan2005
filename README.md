@@ -1,56 +1,113 @@
-# Hi there, I'm Jesan Khan! 👋
+<div align="center">
 
-### 🎓 Data Science Student
-[![Portfolio](https://img.shields.io/badge/Portfolio-00d4aa?style=for-the-badge&logo=github&logoColor=black)](https://jesankhan2005.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jesankhan2005)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/jesankhan2005)
+<img src="assets/hero.svg" width="100%" alt="Jesan Khan — Data Science and AI/ML Developer" />
 
----
+</div>
 
-## 🧑‍💻 About Me
+<table>
+<tr>
+<td width="31%" valign="top">
 
-- 🎓 **B.Sc Data Science** student at **MAKAUT University**, Kolkata
-- 💡 Passionate about turning raw data into meaningful insights
-- 🚀 Always learning, always building
-- 📍 Kolkata, West Bengal, India
+<div align="center">
 
----
+<img src="https://github.com/jesankhan2005.png" width="150" alt="Jesan Khan GitHub avatar" />
 
-## 🛠️ Tech Stack
+# JESAN KHAN
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**DATA SCIENCE STUDENT**
+
+Kolkata, West Bengal, India
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-111827?style=flat-square&logo=github)](https://github.com/jesankhan2005)
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+### `01 / PROFILE`
 
-| Project | Description | Link |
-|---|---|---|
-| 🎬 Movie Recommendation App | ML-powered app using Cosine Similarity (5000+ movies) | [Live App](https://jesankhan2005-movie-recommendation-app.streamlit.app) |
-| 🔍 Chicago Crime Analysis | Analyzed 7.8M+ crime records with Python & SQL | [GitHub](https://github.com/jesankhan2005/crime-data-analysis) |
-| 🚢 Titanic Prediction | 78.2% accuracy on Kaggle using Random Forest | [GitHub](https://github.com/jesankhan2005/titanic-survival) |
-| 🎮 Hussle Harry Game | Browser game built with HTML5 Canvas & JavaScript | [Play Now](https://jesankhan2005.github.io/hussle-harry-web) |
-| 😊 Twitter Sentiment | NLP sentiment classifier using TextBlob | [GitHub](https://github.com/jesankhan2005/twitter-sentiment) |
-| 🏏 IPL SQL Analysis | Cricket stats analysis (2008-2022) using SQL | [GitHub](https://github.com/jesankhan2005/ipl-sql-analysis) |
+🎓 B.Sc Data Science  
+🏛️ MAKAUT University  
+📍 Kolkata, India  
 
----
+### `02 / FOCUS`
 
-## 📊 GitHub Stats
+- Data Science
+- Machine Learning
+- Artificial Intelligence
+- Data Analytics
 
-![Jesan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jesankhan2005&show_icons=true&theme=radical)
+### `03 / CONNECT`
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jesankhan2005&layout=compact&theme=radical)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-30205C?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
 
----
+[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-30205C?style=flat-square&logo=kaggle)](YOUR_KAGGLE_URL)
 
-## 📫 Contact Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-30205C?style=flat-square&logo=googlechrome)](YOUR_PORTFOLIO_URL)
 
-- 📧 Email: jesankhan743357@gmail.com
-- 🌐 Portfolio: https://jesankhan2005.github.io
+</td>
+<td width="69%" valign="top">
+
+## `// HELLO, WORLD`
+
+# Building with data.  
+# Thinking with AI.
+
+I'm **Jesan Khan**, a B.Sc Data Science student interested in turning raw data into meaningful insights and building practical machine-learning solutions.
+
+**CURRENT MODE** `LEARNING • BUILDING • EXPLORING`
+
+<img src="assets/impact.svg" width="100%" alt="Focus areas dashboard" />
+
+## `// WHAT I DO`
+
+| DATA SCIENCE | MACHINE LEARNING |
+|:---|:---|
+| Explore and understand datasets | Build predictive models |
+| Find patterns and insights | Experiment with algorithms |
+| Work with Python and SQL | Learn model evaluation |
+
+## `// TECH STACK`
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,html,git&theme=dark" alt="Python, JavaScript, HTML and Git" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-2563EB?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+## `// SELECTED PROJECTS`
+
+<img src="assets/projects.svg" width="100%" alt="Featured project cards" />
+
+| PROJECT | DETAILS | LINK |
+|:---|:---|:---:|
+| 🎬 Movie Recommendation App | Cosine Similarity · 5,000+ movies | [Live](YOUR_MOVIE_APP_URL) |
+| 🔎 Chicago Crime Analysis | Analysis of 7.8M+ records using Python & SQL | [Repo](YOUR_CHICAGO_PROJECT_URL) |
+| 🚢 Titanic Prediction | Random Forest · 78.2% reported accuracy | [Repo](YOUR_TITANIC_PROJECT_URL) |
+
+## `// GITHUB ACTIVITY`
+
+<img src="https://github-readme-stats.vercel.app/api?username=jesankhan2005&show_icons=true&hide_border=true&bg_color=0B0A18&title_color=A78BFA&icon_color=38BDF8&text_color=E5E7EB" width="100%" alt="GitHub statistics" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jesankhan2005&hide_border=true&background=0B0A18&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" alt="GitHub contribution streak" />
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="assets/footer.svg" width="100%" alt="Let's build something great" />
+
+**LET'S BUILD SOMETHING GREAT.**
+
+[GitHub](https://github.com/jesankhan2005) · [LinkedIn](YOUR_LINKEDIN_URL) · [Kaggle](YOUR_KAGGLE_URL)
+
+<sub>Designed with curiosity • Powered by data • Driven by learning</sub>
+
+</div>

@@ -1,0 +1,22 @@
+JESAN KHAN — GitHub Profile Dashboard
+
+1. Upload README.md to the root of the public repository named:
+   jesankhan2005
+
+2. Upload the entire assets/ folder beside README.md.
+   Keep the folder name and SVG filenames unchanged.
+
+3. Replace these placeholders in README.md with your real URLs:
+   YOUR_LINKEDIN_URL
+   YOUR_KAGGLE_URL
+   YOUR_PORTFOLIO_URL
+   YOUR_MOVIE_APP_URL
+   YOUR_CHICAGO_PROJECT_URL
+   YOUR_TITANIC_PROJECT_URL
+
+4. The 78.2% Titanic result and project metrics were taken from your
+   supplied existing profile screenshot; verify them before publishing.
+
+Note: GitHub sanitizes HTML/CSS. This design uses supported tables,
+images and SVG assets to approximate the video layout. It is not an
+interactive website; GitHub README cannot run custom JavaScript/CSS.
